@@ -127,8 +127,7 @@ Includes:
 
 * Binary CNN
 * CNN1D
-* CNN2D
-* CNN3D
+
 
 ---
 
